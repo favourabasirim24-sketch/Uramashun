@@ -790,7 +790,7 @@ class _HardwareSettingsCardState extends State<_HardwareSettingsCard> {
     // Android/iOS: detect available RAM and processor count
     final cores = Platform.numberOfProcessors;
     
-    if (cores >= 8) {
+    if (cores >= 99) {
       // High-end device (e.g. Snapdragon 8 Gen 2+, Dimensity 9000+)
       return {
         'backend': 'opencl',
