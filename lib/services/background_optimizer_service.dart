@@ -1,7 +1,7 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:hive/hive.dart';
-import 'package:disable_battery_optimization/disable_battery_optimization.dart';
+import 'battery_opt.dart';
 
 /// Checks and prompts the user to disable battery optimization on Android.
 /// This is critical on Samsung and other aggressive OEMs that kill background apps.
